@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortfit"
+version = "0.1.0"
+description = "Check and fix short-form vertical videos before posting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jiang Yongfa" }]
+keywords = ["video", "ffmpeg", "vertical-video", "tiktok", "reels", "shorts", "douyin"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+shortfit = "shortfit:main"
+
+[tool.setuptools]
+py-modules = ["shortfit"]
